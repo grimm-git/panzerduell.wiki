@@ -3,7 +3,9 @@
 PanzerDuell is a retro game in the style of C64/Amiga games and it was written in [MMBasic](https://mmbasic.com/) for the Color Maximite 2 (CMM2). The Colour Maximite 2 is a small self contained computer inspired by the home computers of the early 80's such as the Tandy TRS-80,
 Commodore 64 and Apple II. (https://geoffg.net/maximite.html)
 
+<center>
 <img width="400" alt="PanzerDuell_Titel" src="https://github.com/user-attachments/assets/c6eb6a4d-a81a-4630-baba-a11035634262" />
+</center>
 
 It was inspired by old classics from the game arcades but the game code, graphics and sound has been created from scratch. The result is my up-to-now most ambitious project with
 * Up to four players
