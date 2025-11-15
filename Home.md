@@ -21,6 +21,6 @@ PanzerDuell is a multiplayer game for one to four players and can be played with
 Please be aware that there are different types of USB keyboards which have different capabilities to detect multiple keys at the same time. So if you assign new keys for two players, please check, if all keys can be detected independently and are not blocked by other keys.
 
 ## Gameplay
-The goal of the game is to beat the opponent in combat exercises. You are driving a tank in an arena and have to fight the tanks of your opponents. If your tank get hit, you can send in the crew to repair it and continue the battle. When your repair kits are use up the battle is over, at least for you.
+The goal of the game is to beat the opponent in combat exercises. You are driving a tank in an arena and have to fight the tanks of your opponents. If your tank gets hit, you can send in the mechanics to repair it and continue the battle. When your repair kits are used-up the battle is over, at least for you.
 ![PanzerDuell Gameplay](https://github.com/user-attachments/assets/89fa7c1d-7858-41c0-8444-7a7837e54914)
 
