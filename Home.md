@@ -1,26 +1,15 @@
-# PanzerDuell
+# Welcome to Matthias' CMM2 Games repository
 
-PanzerDuell is a retro game in the style of C64/Amiga games and it was written in [MMBasic](https://mmbasic.com/) for the Color Maximite 2 (CMM2). The Colour Maximite 2 is a small self contained computer inspired by the home computers of the early 80's such as the Tandy TRS-80,
-Commodore 64 and Apple II. (https://geoffg.net/maximite.html)
+In 2024 I got hold of an Color Maximite 2 and fell immideately in love with it. The CMM2 is a small self contained computer inspired by
+the home computers of the early 80's such as the Tandy TRS-80, Commodore 64 and Apple II. (https://geoffg.net/maximite.html)
 
-![PanzerDuell Title](https://github.com/user-attachments/assets/c6eb6a4d-a81a-4630-baba-a11035634262)
+It's main advantages: It is fast, it contains a fantastic BASIC and it is boot in zero time, literally.
 
-It was inspired by old classics from the game arcades but the game code, graphics and sound has been created from scratch. The result is my up-to-now most ambitious project with
-* Up to four players
-* Multiple maps for each player setting
-* A particle engine for special effects
-* an fully destructible environment
-* a cunning robot opponent for single player
+Since then I spent some time to program small games in BASIC. Below you will find my current repository. All of them have been bublished under the GPL v3 and could be downloaded here on GitHub.
 
-## Player Configuration
-PanzerDuell is a multiplayer game for one to four players and can be played with keyboard and/or Nunchuks. The keyboard control can be configured so it matches the personal preferences.
+My biggest reward would be, if one of you get inspired for own projects by my work.
 
-![PanzerDuell Players](https://github.com/user-attachments/assets/21311cf8-3224-455f-98a7-7688d1503f7d)
-![Panzerduell Keyboard Settings](https://github.com/user-attachments/assets/5e498129-e2fb-4c2a-8949-7ee007cbdeec)
-
-Please be aware that there are different types of USB keyboards which have different capabilities to detect multiple keys at the same time. So if you assign new keys for two players, please check, if all keys can be detected independently and are not blocked by other keys.
-
-## Gameplay
-The goal of the game is to beat the opponent in combat exercises. You are driving a tank in an arena and have to fight the tanks of your opponents. If your tank gets hit, you can send in the mechanics to repair it and continue the battle. When your repair kits are used-up the battle is over, at least for you.
-![PanzerDuell Gameplay](https://github.com/user-attachments/assets/89fa7c1d-7858-41c0-8444-7a7837e54914)
-
+* [Boing'n'Pop!](https://github.com/grimm-git/Boing-n-Pop/wiki/boing%E2%80%90n%E2%80%90pop)
+* [PanzerDuell](https://github.com/grimm-git/panzerduell/wiki/panzerduell)
+* Fort Micromite
+* Air Rescue
