@@ -11,5 +11,5 @@ My biggest reward would be, if one of you get inspired for own projects by my wo
 
 * [Boing'n'Pop!](https://github.com/grimm-git/Boing-n-Pop/wiki/boing%E2%80%90n%E2%80%90pop)
 * [PanzerDuell](https://github.com/grimm-git/panzerduell/wiki/panzerduell)
-* Fort Micromite
-* Air Rescue
+* [Fort Micromite](https://github.com/grimm-git/fortmicromite/wiki/fort_micromite)
+* [Air Rescue](https://github.com/grimm-git/airrescue/wiki/airrescue)
