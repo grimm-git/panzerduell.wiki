@@ -1,4 +1,4 @@
-# Welcome to Matthias' CMM2 Games repository
+# Welcome to Matthias' CMM2 repository
 
 In 2024 I got hold of an Color Maximite 2 and fell immideately in love with it. The CMM2 is a small self contained computer inspired by
 the home computers of the early 80's such as the Tandy TRS-80, Commodore 64 and Apple II. (https://geoffg.net/maximite.html)
@@ -8,6 +8,13 @@ It's main advantages: It is fast, it contains a fantastic BASIC and it is boot i
 Since then I spent some time to program small games in BASIC. Below you will find my current repository. All of them have been bublished under the GPL v3 and could be downloaded here on GitHub.
 
 My biggest reward would be, if one of you get inspired for own projects by my work.
+
+### [CMM2 Profiler](https://github.com/grimm-git/CMM2Profiler/wiki/CMM2%E2%80%90Profiler)
+<img width="240" alt="CMM2 Profiler" src="https://github.com/grimm-git/CMM2Profiler/assets/145220882/b8c43c94-4e96-478c-97a0-3612c3b10f48" />
+
+A performance analyzing tool for CMM2 Basic Programs (MMBasic) using the original source code and a profiler log which was recorded on an CMM2 computer. It is the key to find bottlenecks and time killers which are bad for the performance of the program.
+
+- [source code in Git repository](https://github.com/grimm-git/cmm2profiler)
 
 ### [Boing'n'Pop!](https://github.com/grimm-git/Boing-n-Pop/wiki/boing%E2%80%90n%E2%80%90pop)
 <img width="240" alt="Two players gameplay" src="https://github.com/user-attachments/assets/68de29a5-0dbf-44e6-b69b-c6ff9ccbb5fd" />
